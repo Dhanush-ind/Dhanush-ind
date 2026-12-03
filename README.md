@@ -1,5 +1,9 @@
 
 <div align="center">
+  <img src="./black-flower.gif" width="100%" alt="Black flower animation"/>
+</div>
+
+<div align="center">
 
 <img src="./assets/black-flower.gif" width="100%" />
 
